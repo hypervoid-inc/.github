@@ -92,9 +92,9 @@ Chat windows reason for a minute, then forget you exist. Construct gives an AI c
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Ahrefs DR4: I checked 100 sites and 88 of them lose Domain Rating](https://construct.computer/blog/ahrefs-dr4/)
-- [Which AI employees do ChatGPT, Google and Claude recommend?](https://construct.computer/blog/ai-search-recommends-ai-employees/)
-- [What can your AI agent delete? Scope its access before it acts](https://construct.computer/blog/what-can-your-ai-agent-delete/)
+- [AI agent incidents and AI data breaches of 2026, all sourced](https://construct.computer/blog/ai-incidents-2026/)
+- [Lindy AI alternatives: what it costs now, and what else fits](https://construct.computer/blog/lindy-alternatives/)
+- [Ahrefs DR4: why your Domain Rating dropped, from 100 sites](https://construct.computer/blog/ahrefs-dr4/)
 <!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://construct.computer/blog/)
