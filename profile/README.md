@@ -92,9 +92,9 @@ Chat windows reason for a minute, then forget you exist. Construct gives an AI c
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Whiteboard, a free task board for AI agents and your team](https://construct.computer/blog/task-board-for-ai-agents/)
 - [How to find connections on X &lpar;Twitter&rpar; and get a warm intro](https://construct.computer/blog/warm-intro-on-x/)
 - [AI agent incidents and AI data breaches of 2026, all sourced](https://construct.computer/blog/ai-incidents-2026/)
-- [Lindy AI alternatives: what it costs now, and what else fits](https://construct.computer/blog/lindy-alternatives/)
 <!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://construct.computer/blog/)
